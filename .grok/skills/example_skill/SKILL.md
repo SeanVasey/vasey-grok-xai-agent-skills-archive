@@ -1,0 +1,1 @@
+Template for new skills. Copy this structure.
